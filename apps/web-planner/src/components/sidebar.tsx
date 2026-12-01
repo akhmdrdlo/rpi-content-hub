@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import { BookOpenCheck, Boxes, CalendarDays, Clapperboard, Film, Flag, LayoutDashboard, Menu, Radar, X } from "lucide-react";
 import { ArabesquePattern } from "@/components/brand/arabesque-pattern";
 import { ScallopEdge } from "@/components/brand/scallop-edge";
@@ -86,12 +86,10 @@ function NavLinks({
 export function Sidebar() {
   const drawer = useRef<HTMLDialogElement>(null);
   const pathname = usePathname();
-  const [pendingHref, setPendingHref] = useState<string | null>(null);
+  const [navTarget, setNavTarget] = useState<{ from: string; to: string } | null>(null);
+  const pendingHref = navTarget && navTarget.from === pathname ? navTarget.to : null;
+  const startNav = (href: string) => setNavTarget({ from: pathname, to: href });
   const close = () => drawer.current?.close();
-
-  useEffect(() => {
-    setPendingHref(null);
-  }, [pathname]);
 
   return (
     <>
@@ -113,7 +111,7 @@ export function Sidebar() {
           <Wordmark />
         </div>
         <nav aria-label="Navigasi utama" className="relative">
-          <NavLinks onStartNav={setPendingHref} pendingHref={pendingHref} />
+          <NavLinks onStartNav={startNav} pendingHref={pendingHref} />
         </nav>
         <p className="relative mt-auto border-t border-gold/50 pt-4 font-serif text-base text-white/90 italic">
           Rumah Pelopor Indonesia
@@ -153,7 +151,7 @@ export function Sidebar() {
             </button>
           </div>
           <nav aria-label="Navigasi utama">
-            <NavLinks onNavigate={close} onStartNav={setPendingHref} pendingHref={pendingHref} />
+            <NavLinks onNavigate={close} onStartNav={startNav} pendingHref={pendingHref} />
           </nav>
         </div>
       </dialog>

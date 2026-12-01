@@ -41,7 +41,7 @@ const pipelineGuide = `Empat tipe pipeline video (pilih sesuai isi):
 - TYPE_A_CLIPPER: potongan kajian ustadz (mis. UHA, UAH). Untuk dakwah/retensi atau tema rezeki di Sedekah Jumat. Jangan memotong ucapan di tengah kalimat sampai mengubah makna; sebutkan nama ustadz dan sumber kajian.
 - TYPE_B_MOTION_DONASI: hard-sell sedekah atau update penyaluran, foto dengan Ken Burns, paket donasi dan rekening BSI terbaca jelas. Untuk konten penggalangan & penyaluran (porsi 40%).
 - TYPE_C_VECTOR_ANIM: animasi vektor Sirah Nabawiyah & edukasi. Tidak boleh menggambarkan wajah/sosok Nabi, keluarga Nabi, sahabat utama, atau malaikat.
-- TYPE_D_SKITS_DOC: skits, ngobrol Islam, dokumenter Lansia Produktif (Reels 45–60 detik).`;
+- TYPE_D_SKITS_DOC: skits 1 orang saja (host menjelaskan satu pelajaran singkat ke kamera, ATAU 1 model memperagakan momen relatable sehari-hari dengan caption/teks besar di layar), atau dokumenter Lansia Produktif (Reels 45–60 detik).`;
 
 function dalilRule(dalil: VerifiedDalil[]) {
   if (dalil.length === 0)

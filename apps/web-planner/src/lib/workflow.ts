@@ -52,10 +52,34 @@ export const pipelineInfo = {
   TYPE_A_CLIPPER: { short: "A", label: "Tipe A · Klip kajian", desc: "Potongan kajian ustadz dengan subtitle kinetik." },
   TYPE_B_MOTION_DONASI: { short: "B", label: "Tipe B · Motion donasi", desc: "Ajakan sedekah atau kabar penyaluran, lengkap dengan paket donasi." },
   TYPE_C_VECTOR_ANIM: { short: "C", label: "Tipe C · Animasi vektor", desc: "Sirah dan edukasi animasi, tanpa menggambarkan wajah Nabi dan sahabat." },
-  TYPE_D_SKITS_DOC: { short: "D", label: "Tipe D · Skit & dokumenter", desc: "Ngobrol Islam, skit ringan, atau kisah Lansia Produktif." },
+  TYPE_D_SKITS_DOC: { short: "D", label: "Tipe D · Skit & dokumenter", desc: "Skit 1 orang (penjelas pelajaran / relatable moment + teks video) atau kisah Lansia Produktif." },
+} as const;
+
+export const skitFormatInfo = {
+  solo_presenter: {
+    label: "1 Orang Menjelaskan (Pelajaran)",
+    desc: "Satu host/talent berbicara langsung ke kamera menyampaikan hikmah atau pelajaran singkat.",
+  },
+  solo_relatable: {
+    label: "1 Model Relatable + Teks di Video",
+    desc: "Satu model memperagakan momen sehari-hari tanpa dialog panjang; pesan tampil lewat caption besar di layar.",
+  },
+  doc_story: {
+    label: "Dokumenter / Profil Singkat",
+    desc: "Potret kegiatan nyata atau Lansia Produktif dengan narasi & teks layar bermartabat.",
+  },
 } as const;
 
 /** Pipelines that render from a source recording (job spec `source`). */
 export const usesSource = (p: ContentItem["pipeline"]) => p === "TYPE_A_CLIPPER" || p === "TYPE_D_SKITS_DOC";
 
-export const blankSource = { source_url: "", source_start: "", source_end: "", source_file: "", speaker: "" } satisfies Partial<ContentItem>;
+export const blankSource = {
+  description: "",
+  full_script: "",
+  skit_format: "",
+  source_url: "",
+  source_start: "",
+  source_end: "",
+  source_file: "",
+  speaker: "",
+} satisfies Partial<ContentItem>;

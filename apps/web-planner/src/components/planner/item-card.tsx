@@ -1,7 +1,7 @@
 "use client";
 
 import { useDraggable } from "@dnd-kit/core";
-import { ArrowRightLeft, Copy, GripVertical, Lock, Send } from "lucide-react";
+import { ArrowRightLeft, Copy, FileText, GripVertical, Lock, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
   DropdownMenu,
@@ -16,7 +16,7 @@ import { formatDate } from "@/lib/dates";
 import { addDays } from "@/lib/hijri";
 import type { ContentItem } from "@/lib/store";
 import { cn } from "@/lib/utils";
-import { allStatuses, pipelineInfo, statusInfo } from "@/lib/workflow";
+import { allStatuses, pipelineInfo, skitFormatInfo, statusInfo } from "@/lib/workflow";
 import type { Notice } from "./planner";
 
 export type CardActions = {
@@ -156,8 +156,23 @@ export function ItemCard({ item, compact, actions, notice }: { item: ContentItem
             <StatusLabel status={item.status} />
             <span>Tipe {pipelineInfo[item.pipeline].short}</span>
             {!compact && item.publish_date && <span>{formatDate(item.publish_date, { day: "numeric", month: "short" })}</span>}
+            {!compact && item.skit_format && (
+              <span className="rounded bg-secondary px-1.5 py-0.2 font-medium text-secondary-foreground">
+                {skitFormatInfo[item.skit_format].label}
+              </span>
+            )}
+            {!compact && item.full_script && (
+              <span className="inline-flex items-center gap-0.5 font-medium text-primary">
+                <FileText className="size-3" aria-hidden /> Naskah
+              </span>
+            )}
             {item.locked && <LockedLabel />}
           </span>
+          {!compact && item.description && (
+            <span className="mt-1.5 line-clamp-2 block text-xs leading-relaxed text-muted-foreground">
+              {item.description}
+            </span>
+          )}
         </button>
         <div className="ml-auto">
           <MoveMenu item={item} actions={actions} />

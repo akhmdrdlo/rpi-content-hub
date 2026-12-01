@@ -11,7 +11,7 @@ import { Sheet, SheetContent, SheetDescription, SheetTitle } from "@/components/
 import { Textarea } from "@/components/ui/textarea";
 import { campaigns as defaultCampaigns, type Campaign } from "@/lib/campaigns";
 import type { ContentItem } from "@/lib/store";
-import { allStatuses, pipelineInfo, ruleError, usesSource } from "@/lib/workflow";
+import { allStatuses, pipelineInfo, ruleError, skitFormatInfo, usesSource } from "@/lib/workflow";
 
 export type Draft = Omit<ContentItem, "id" | "created_at" | "updated_at" | "source" | "reference_video_id"> & { id?: string };
 
@@ -132,6 +132,69 @@ function EditorForm({ initial, dalil, campaigns, onClose, onSave, onDelete }: Om
         </div>
         <Input id="f-hook" className={field} maxLength={120} value={d.hook_3sec} onChange={(e) => set("hook_3sec", e.target.value)} />
         <p className="text-xs text-muted-foreground">Menarik tapi jujur, sesuai isi video.</p>
+      </div>
+
+      <div className="grid gap-2">
+        <Label htmlFor="f-description">Deskripsi &amp; konsep detail</Label>
+        <Textarea
+          id="f-description"
+          rows={3}
+          placeholder="Jelaskan alur visual, suasana, angle cerita, dan pesan utama yang ingin disampaikan…"
+          value={d.description}
+          onChange={(e) => set("description", e.target.value)}
+        />
+      </div>
+
+      {d.pipeline === "TYPE_D_SKITS_DOC" && (
+        <fieldset className="grid gap-2 rounded-xl bg-canvas p-3.5 ring-1 ring-border">
+          <legend className="px-1 text-xs font-semibold tracking-wide text-navy uppercase">
+            Model Skit (1 Orang / 1 Model)
+          </legend>
+          {(Object.keys(skitFormatInfo) as (keyof typeof skitFormatInfo)[]).map((k) => (
+            <label key={k} className="flex min-h-11 cursor-pointer items-start gap-3 rounded-lg bg-card p-2.5 ring-1 ring-border has-checked:ring-2 has-checked:ring-primary">
+              <input
+                type="radio"
+                name="skit_format"
+                className="mt-1 size-4 accent-primary"
+                checked={d.skit_format === k}
+                onChange={() => set("skit_format", k)}
+              />
+              <span>
+                <span className="block text-sm font-semibold">{skitFormatInfo[k].label}</span>
+                <span className="block text-xs text-muted-foreground">{skitFormatInfo[k].desc}</span>
+              </span>
+            </label>
+          ))}
+        </fieldset>
+      )}
+
+      <div className="grid gap-2">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <Label htmlFor="f-full-script">Naskah lengkap (VO / monolog / teks layar)</Label>
+          {!d.full_script.trim() && (
+            <button
+              type="button"
+              onClick={() =>
+                set(
+                  "full_script",
+                  d.skit_format === "solo_relatable"
+                    ? `[0-3 dtk | Hook Visual]\n1 model memperlihatkan momen nyata di layar (tanpa dialog).\nTeks layar: "${d.hook_3sec || "HOOK UTAMA"}"\n\n[3-25 dtk | Momen Relatable]\nEkspresi tenang / keseharian 1 orang.\nTeks layar berurutan: tulis 2-3 kalimat pendek yang mengena.\n\n[25-35 dtk | Penutup & CTA]\nSenyum hangat.\nTeks layar: Ajakan lembut + @kamipelopor.`
+                    : `[0-3 dtk | Opening]\nHost langsung menghadap kamera: "${d.hook_3sec || "Kalimat pembuka yang jujur & relatable"}"\n\n[3-30 dtk | Isi & Pelajaran]\nJelaskan 1 pelajaran inti dengan bahasa hangat dan memuliakan.\n\n[30-40 dtk | Penutup]\nAjakan berbuat baik / bagikan pengingat ini bersama Rumah Pelopor Indonesia.`,
+                )
+              }
+              className="text-xs font-semibold text-primary underline-offset-4 hover:underline"
+            >
+              Isi template naskah
+            </button>
+          )}
+        </div>
+        <Textarea
+          id="f-full-script"
+          rows={6}
+          placeholder="Tulis naskah utuh per detik (Opening, Isi/Pelajaran, Teks Layar, dan Penutup)…"
+          value={d.full_script}
+          onChange={(e) => set("full_script", e.target.value)}
+        />
       </div>
 
       {usesSource(d.pipeline) && (

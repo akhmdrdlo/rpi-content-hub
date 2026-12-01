@@ -1,19 +1,22 @@
 [
   {
     "id": "rpi-dec-01",
-    "title": "Skit Ngobrol · \"Gaji Baru Turun, Kok Sudah Habis?\"",
+    "title": "Skit 1 Model · \"Baru Awal Bulan, Saldo Sudah Menipis?\"",
     "campaign_tag": "dakwah-retensi",
     "pipeline": "TYPE_D_SKITS_DOC",
+    "skit_format": "solo_relatable",
     "status": "SCRIPTING",
     "publish_date": "2026-12-01",
     "locked": false,
-    "hook_3sec": "GAJI BARU TURUN, TAPI KOK RASANYA CEPAT HABIS?",
+    "hook_3sec": "BARU TANGGAL MUDA, TAPI KOK RASANYA CEPAT HABIS?",
+    "description": "Skit 1 model tanpa dialog (relatable moment + teks besar di layar). Talent duduk sendiri di meja dengan secangkir teh, melihat catatan pengeluaran di ponsel dengan ekspresi tenang namun berpikir. Tidak perlu lawan main — pesan disampaikan lewat urutan teks layar yang jujur dan BGM akustik lembut.",
+    "full_script": "[0-3 dtk | Hook Visual]\nShot close-up 1 orang menatap layar ponsel sambil menarik napas pelan.\nTeks layar: \"BARU TANGGAL MUDA, TAPI KOK RASANYA CEPAT HABIS?\"\n\n[3-14 dtk | Momen Relatable]\nTalent menulis catatan kecil di buku saku, lalu terhenti sejenak.\nTeks layar 1: \"Kadang kita sibuk menghitung yang keluar...\"\nTeks layar 2: \"...sampai lupa menjaga keberkahan dari yang sedikit.\"\n\n[14-26 dtk | Pelajaran Singkat]\nTalent menyisihkan selembar uang/membuka catatan sedekah, lalu tersenyum tenang.\nTeks layar: \"Sisihkan di awal, bukan menunggu sisa. Keberkahan sering datang dari hal kecil yang rutin.\"\n\n[26-32 dtk | Penutup Soft CTA]\nTeks layar: \"Pengingat untuk kita semua hari ini · @kamipelopor\"",
     "script_points": [
-      "Adegan 1: Dua rekan kerja ngobrol santai soal gaji yang terasa cepat habis.",
-      "Adegan 2: Teman mengingatkan soal keberkahan harta lewat sedekah kecil.",
-      "Adegan 3: Tutup dengan senyum & ajakan berbagi tanpa menggurui."
+      "Baru tanggal muda, tapi kok rasanya cepat habis?",
+      "Kadang bukan jumlahnya yang kurang, tapi keberkahannya yang perlu dijaga.",
+      "Sisihkan di awal, bukan menunggu sisa."
     ],
-    "caption": "Kadang bukan jumlahnya yang kurang, tapi keberkahannya yang perlu kita jaga. Yuk mulai sisihkan sedekah kecil hari ini. @kamipelopor",
+    "caption": "Pernah merasa awal bulan baru lewat, tapi pengeluaran serasa lari lebih cepat? Kadang bukan nominalnya yang kurang, tapi keberkahannya yang perlu kita jaga bersama. Yuk biasakan sisihkan kebaikan di awal. @kamipelopor",
     "reference_video_id": "viral-uha-balasan-sedekah",
     "asset_paths": [
       "media/aksi-sosial-cek-kesehatan-04.jpg"
@@ -22,29 +25,32 @@
     "source_start": "",
     "source_end": "",
     "source_file": "",
-    "speaker": "Tim Skit Rumah Pelopor",
+    "speaker": "Talent Solo · Rumah Pelopor",
     "dalil_id": null,
     "dalil_checked": false,
     "dignified_checked": true,
     "source": "manual",
     "created_at": "2026-12-01T09:00:00.000Z",
-    "updated_at": "2026-12-01T09:00:00.000Z"
+    "updated_at": "2026-12-01T12:55:00.000Z"
   },
   {
     "id": "rpi-dec-02",
     "title": "Motion Donasi · Setiap Anak Berhak Belajar",
     "campaign_tag": "sedekah-alat-tulis",
     "pipeline": "TYPE_B_MOTION_DONASI",
+    "skit_format": "",
     "status": "SCRIPTING",
     "publish_date": "2026-12-02",
     "locked": false,
     "hook_3sec": "SETIAP ANAK BERHAK BELAJAR",
+    "description": "Video motion foto penyaluran alat tulis dengan efek Ken Burns halus. Fokus pada senyum dan semangat belajar anak-anak (dignified storytelling, tanpa memicu rasa iba berlebihan), diakhiri tampilan 4 paket donasi mulai Rp 50.000 dan rekening BSI selama minimal 5 detik.",
+    "full_script": "[0-5 dtk | Scene 1 · Hook]\nVisual: Foto anak belajar dengan pencahayaan hangat (Ken Burns In).\nVO / Teks: \"SETIAP ANAK BERHAK BELAJAR.\"\n\n[5-11 dtk | Scene 2 · Kenyataan]\nVisual: Anak-anak merapikan buku di meja belajar.\nVO / Teks: \"Semangat mereka besar, sementara perlengkapan belajarnya masih terbatas.\"\n\n[11-17 dtk | Scene 3 · Solusi]\nVisual: Tumpukan buku tulis dan pensil baru.\nVO / Teks: \"Satu paket alat tulis darimu, satu langkah nyata menuju cita-cita mereka.\"\n\n[17-24 dtk | Scene 4 · Paket Donasi]\nVisual: Kartu Paket (Peduli Belajar Rp 50.000 – Generasi Cerdas Rp 200.000).\n\n[24-30 dtk | Outro Rekening BSI ≥ 5 dtk]\nBadge: \"Terakhir 8 Desember!\"\nBSI 2025-2045-09 a.n. Rumah Pelopor Indonesia · @kamipelopor",
     "script_points": [
-      "Semangat mereka besar, alat tulisnya terbatas.",
-      "Satu paket alat tulis, satu langkah menuju cita-cita.",
-      "Pilih paket mulai Rp 50.000 sebelum 8 Desember."
+      "SETIAP ANAK BERHAK BELAJAR",
+      "Semangat mereka besar, alat tulisnya terbatas",
+      "Satu paket alat tulis, satu langkah menuju cita-cita"
     ],
-    "caption": "Setiap anak berhak belajar. Yuk titipkan paket alat tulis terbaik sebelum 8 Desember melalui BSI 2025-2045-09 a.n. Rumah Pelopor Indonesia. @kamipelopor",
+    "caption": "Setiap anak berhak belajar dengan layak. Yuk titipkan paket alat tulis terbaikmu sebelum penutupan 8 Desember melalui BSI 2025-2045-09 a.n. Rumah Pelopor Indonesia. @kamipelopor",
     "reference_video_id": "viral-rz-riska-cita",
     "asset_paths": [
       "media/alat-tulis-01.jpg",
@@ -61,22 +67,25 @@
     "dignified_checked": true,
     "source": "manual",
     "created_at": "2026-12-01T09:00:00.000Z",
-    "updated_at": "2026-12-01T09:00:00.000Z"
+    "updated_at": "2026-12-01T12:55:00.000Z"
   },
   {
     "id": "rpi-dec-03",
     "title": "Klip Kajian · Rahasia Rezeki & Makna Ikhtiar",
     "campaign_tag": "sedekah-dhuafa",
     "pipeline": "TYPE_A_CLIPPER",
+    "skit_format": "",
     "status": "IDEA",
     "publish_date": "2026-12-03",
     "locked": false,
     "hook_3sec": "REZEKI SUDAH DIJAMIN, TAPI KENAPA HARUS IKHTIAR?",
+    "description": "Potongan kajian Ustadz Adi Hidayat berdurasi 40 detik dari kanal resmi Adi Hidayat Official. Pastikan pemotongan kalimat utuh dari awal hingga akhir penjelasan agar makna hukum dan konteks syar'inya tidak berubah, lengkap dengan credit ustadz di lower-third.",
+    "full_script": "[0-3 dtk | Hook]\nKlip dimulai tepat saat ustadz membuka pertanyaan tentang hakikat ikhtiar.\nTeks Hook: \"REZEKI SUDAH DIJAMIN, TAPI KENAPA HARUS IKHTIAR?\"\n\n[3-37 dtk | Isi Kajian + Subtitle Kinetik]\nSubtitle per 3–4 kata (Inter SemiBold, kata aktif Amber #F2A72B) mengikuti ucapan ustadz tentang keterkaitan ikhtiar, syukur, dan berbagi.\nLower-third tetap: Ustadz Adi Hidayat · Adi Hidayat Official.\n\n[37-40 dtk | Outro Soft CTA]\n\"Simak kajian penuhnya & bagikan kebaikan · @kamipelopor\"",
     "script_points": [
       "Ikhtiar adalah bentuk ketaatan kita dalam menjemput rezeki halal.",
       "Sebagian rezeki yang kita terima adalah titipan untuk saudara dhuafa."
     ],
-    "caption": "Jemput rezeki dengan ikhtiar terbaik, lalu sempurnakan dengan berbagi. BSI 2025-2045-09 a.n. Rumah Pelopor Indonesia. @kamipelopor",
+    "caption": "Rezeki sudah Allah atur, tugas kita menjemputnya dengan ikhtiar terbaik lalu menyempurnakannya dengan berbagi. Simak pengingat singkat dari Ustadz Adi Hidayat (Adi Hidayat Official). @kamipelopor",
     "reference_video_id": "viral-uah-ikhtiar-rezeki",
     "asset_paths": [],
     "source_url": "https://www.youtube.com/watch?v=rHobVQkCKBY",
@@ -89,22 +98,25 @@
     "dignified_checked": false,
     "source": "remix",
     "created_at": "2026-12-01T09:00:00.000Z",
-    "updated_at": "2026-12-01T09:00:00.000Z"
+    "updated_at": "2026-12-01T12:55:00.000Z"
   },
   {
     "id": "rpi-dec-04",
     "title": "Sedekah Jumat · Pembuka Pintu Keberkahan Pagi",
     "campaign_tag": "sedekah-dhuafa",
     "pipeline": "TYPE_B_MOTION_DONASI",
+    "skit_format": "",
     "status": "IDEA",
     "publish_date": "2026-12-04",
     "locked": false,
     "hook_3sec": "JUMAT PAGI: SATU SEDEKAH, BERLIPAT KEBERKAHAN",
+    "description": "Konten momentum Sedekah Jumat pagi (tayang pukul 06.30 WIB) mengajak donatur menyisihkan sedekah dhuafa. Gaya tenang, ringkas, dan bermartabat seperti referensi BAZNAS TV.",
+    "full_script": "[0-4 dtk | Hook]\nVisual: Kegiatan bakti sosial pagi.\nTeks: \"JUMAT PAGI: SATU SEDEKAH, BERLIPAT KEBERKAHAN.\"\n\n[4-12 dtk | Pesan Utama]\n\"Sebelum aktivitas hari ini dimulai, yuk ringankan langkah saudara dhuafa di sekitar kita.\"\n\n[12-20 dtk | Paket & Rekening BSI]\n\"Mulai Rp 50.000 melalui BSI 2025-2045-09 a.n. Rumah Pelopor Indonesia.\"\n@kamipelopor · www.rumahpelopor.org",
     "script_points": [
       "Awali Jumat pagi dengan sedekah terbaik untuk saudara dhuafa.",
       "Salurkan via BSI 2025-2045-09 a.n. Rumah Pelopor Indonesia."
     ],
-    "caption": "Jumat penuh berkah. Mari ringankan langkah sesama lewat Sedekah Jumat Rumah Pelopor Indonesia. BSI 2025-2045-09. @kamipelopor",
+    "caption": "Jumat penuh berkah. Mari ringankan langkah saudara kita lewat Sedekah Jumat Rumah Pelopor Indonesia. BSI 2025-2045-09 a.n. Rumah Pelopor Indonesia. @kamipelopor",
     "reference_video_id": "viral-baznas-sedekah-subuh",
     "asset_paths": [
       "media/aksi-sosial-cek-kesehatan-05.jpg",
@@ -120,23 +132,26 @@
     "dignified_checked": false,
     "source": "remix",
     "created_at": "2026-12-01T09:00:00.000Z",
-    "updated_at": "2026-12-01T09:00:00.000Z"
+    "updated_at": "2026-12-01T12:55:00.000Z"
   },
   {
     "id": "rpi-dec-05",
     "title": "Animasi Vektor · Cahaya Ilmu yang Tak Pernah Padam",
     "campaign_tag": "dakwah-retensi",
     "pipeline": "TYPE_C_VECTOR_ANIM",
+    "skit_format": "",
     "status": "IDEA",
     "publish_date": "2026-12-05",
     "locked": false,
     "hook_3sec": "CAHAYA ILMU YANG TAK PERNAH PADAM",
+    "description": "Animasi vektor edukasi Islami (non-figuratif, tanpa sosok Nabi/sahabat/malaikat sesuai rules.md). Menggunakan 4 scene SVG modular: RosetteBloom, DesertNight, ScrollBook, dan MosqueArch dengan narasi tenang.",
+    "full_script": "[0-5 dtk | Scene 1 · RosetteBloom]\n\"CAHAYA ILMU YANG TAK PERNAH PADAM.\"\n\n[5-10 dtk | Scene 2 · DesertNight]\n\"Di tengah gelapnya malam, satu pelita ilmu menuntun langkah generasi.\"\n\n[10-15 dtk | Scene 3 · ScrollBook]\n\"Para ulama terdahulu menjaga amanah ilmu dengan ketekunan, adab, dan keikhlasan.\"\n\n[15-21 dtk | Scene 4 · MosqueArch]\n\"Mari terus wariskan semangat belajar untuk generasi pelopor masa depan.\"\n\n[21-24 dtk | Outro]\n\"Simpan & bagikan pengingat ini · @kamipelopor\"",
     "script_points": [
       "Di tengah gelapnya malam, satu pelita ilmu menuntun langkah.",
       "Para ulama menjaga amanah ilmu dengan ketekunan dan adab.",
       "Mari wariskan semangat belajar untuk generasi pelopor."
     ],
-    "caption": "Ilmu yang bermanfaat menjadi amal jariyah yang terus mengalir. Simpan & bagikan pengingat ini. @kamipelopor",
+    "caption": "Ilmu yang bermanfaat menjadi amal jariyah yang terus mengalir. Simpan & bagikan pengingat ini bersama @kamipelopor.",
     "reference_video_id": "viral-kabi-sirah-teladan",
     "asset_paths": [
       "COMPONENT:RosetteBloom",
@@ -154,23 +169,26 @@
     "dignified_checked": false,
     "source": "remix",
     "created_at": "2026-12-01T09:00:00.000Z",
-    "updated_at": "2026-12-01T09:00:00.000Z"
+    "updated_at": "2026-12-01T12:55:00.000Z"
   },
   {
     "id": "rpi-dec-06",
-    "title": "Skit & Dokumenter · Lansia Produktif Tetap Berkarya",
+    "title": "Profil & Skit · Lansia Produktif Tetap Berkarya",
     "campaign_tag": "lansia-produktif",
     "pipeline": "TYPE_D_SKITS_DOC",
+    "skit_format": "doc_story",
     "status": "IDEA",
     "publish_date": "2026-12-06",
     "locked": false,
     "hook_3sec": "USIA SENJA BUKAN ALASAN BERHENTI BERKARYA",
+    "description": "Dokumenter mikro 45 detik menyoroti 1 sosok lansia binaan yang tetap aktif menjaga kesehatan dan kemandirian. Sudut pandang memuliakan etos kerja dan senyum beliau, bukan mengasihani.",
+    "full_script": "[0-3 dtk | Hook]\nVisual: Lansia tersenyum saat mengikuti pemeriksaan kesehatan.\nTeks: \"USIA SENJA BUKAN ALASAN BERHENTI BERKARYA.\"\n\n[3-15 dtk | Keseharian & Kemandirian]\nNarasi: \"Di usia senja, semangat untuk tetap sehat dan mandiri justru jadi teladan bagi kita yang muda.\"\n\n[15-27 dtk | Dampak Nyata]\nNarasi: \"Lewat pemeriksaan kesehatan rutin, para lansia tetap bugar dan terus menebar manfaat di lingkungan sekitar.\"\n\n[27-33 dtk | Outro]\n\"Dukung kemandirian Program Lansia Produktif · www.rumahpelopor.org\"",
     "script_points": [
       "Tetap sehat, mandiri, dan berdaya di usia senja.",
       "Pemeriksaan kesehatan rutin menjaga semangat berkarya.",
       "Bersama Rumah Pelopor, lansia terus menebar manfaat."
     ],
-    "caption": "Memuliakan kemandirian dan etos kerja para lansia pelopor. Dukung program Lansia Produktif melalui www.rumahpelopor.org. @kamipelopor",
+    "caption": "Memuliakan kemandirian dan etos kerja para lansia pelopor. Mari ikut dukung program Lansia Produktif melalui www.rumahpelopor.org. @kamipelopor",
     "reference_video_id": "viral-daai-lansia-berdaya",
     "asset_paths": [
       "media/aksi-sosial-cek-kesehatan-01.jpg",
@@ -184,26 +202,29 @@
     "speaker": "Program Lansia Produktif · Rumah Pelopor",
     "dalil_id": null,
     "dalil_checked": false,
-    "dignified_checked": false,
+    "dignified_checked": true,
     "source": "remix",
     "created_at": "2026-12-01T09:00:00.000Z",
-    "updated_at": "2026-12-01T09:00:00.000Z"
+    "updated_at": "2026-12-01T12:55:00.000Z"
   },
   {
     "id": "rpi-dec-07",
-    "title": "Skit Ringan · \"Besok Terakhir Titip Buku & Pensil!\"",
+    "title": "Skit 1 Orang · \"Kenapa 1 Paket Alat Tulis Bisa Mengubah Semangat Belajar?\"",
     "campaign_tag": "sedekah-alat-tulis",
     "pipeline": "TYPE_D_SKITS_DOC",
+    "skit_format": "solo_presenter",
     "status": "IDEA",
     "publish_date": "2026-12-07",
     "locked": false,
-    "hook_3sec": "BESOK TERAKHIR! YUK SIAPKAN SATU PAKET ALAT TULIS",
+    "hook_3sec": "BESOK TERAKHIR! APA ARTI SATU BUKU TULIS BAGI SEORANG ANAK?",
+    "description": "Skit monolog 1 orang (host bicara langsung ke kamera) sambil memegang 1 buku tulis dan kotak pensil. Format hemat kru (cukup 1 talent + HP tripod), menjelaskan pelajaran sederhana tentang dampak Rp 50.000 menjelang batas 8 Desember.",
+    "full_script": "[0-3 dtk | Opening Host]\n1 talent menghadap kamera sambil mengangkat 1 buku tulis baru.\nUcapan: \"Pernah nggak sih kamu ingat rasanya dapat buku tulis baru waktu sekolah dulu?\"\n\n[3-20 dtk | Pelajaran & Penjelasan]\nHost: \"Buat kita mungkin nilainya setara sekali jajan kopi. Tapi buat adik-adik di lapangan, 1 paket alat tulis baru itu bikin mereka datang ke sekolah dengan rasa percaya diri yang utuh.\"\n\n[20-32 dtk | Pengingat Batas H-1]\nHost: \"Besok, 8 Desember adalah hari terakhir penggalangan Sedekah Alat Tulis di Rumah Pelopor.\"\nTeks layar: Paket Peduli Belajar Rp 50.000 · BSI 2025-2045-09.\n\n[32-38 dtk | Penutup]\nHost: \"Yuk titipkan satu paket sebelum ditutup besok malam. Info lengkap di @kamipelopor.\"",
     "script_points": [
-      "Adegan 1: Tim merapikan tumpukan buku tulis dan pensil siap salur.",
-      "Adegan 2: Pengingat santai bahwa besok 8 Desember batas penggalangan.",
-      "Adegan 3: Info paket mulai Rp 50.000 via BSI 2025-2045-09."
+      "Apa arti satu buku tulis baru bagi semangat belajar seorang anak?",
+      "Satu paket mulai Rp 50.000 menumbuhkan percaya diri di sekolah.",
+      "Besok 8 Desember hari terakhir penggalangan via BSI 2025-2045-09."
     ],
-    "caption": "Tinggal besok! Yuk ikut lengkapi tas sekolah adik-adik kita sebelum penggalangan ditutup 8 Desember. BSI 2025-2045-09 a.n. Rumah Pelopor Indonesia. @kamipelopor",
+    "caption": "Kadang hal sederhana seperti buku tulis dan pensil baru bisa menyalakan lagi semangat belajar seorang anak. Besok 8 Desember adalah hari terakhir penggalangan Sedekah Alat Tulis. Titipkan melalui BSI 2025-2045-09 a.n. Rumah Pelopor Indonesia. @kamipelopor",
     "reference_video_id": null,
     "asset_paths": [
       "media/alat-tulis-02.jpg",
@@ -213,29 +234,32 @@
     "source_start": "",
     "source_end": "",
     "source_file": "",
-    "speaker": "Tim Skit Rumah Pelopor",
+    "speaker": "Host Solo · Rumah Pelopor",
     "dalil_id": null,
     "dalil_checked": false,
     "dignified_checked": false,
     "source": "manual",
     "created_at": "2026-12-01T09:00:00.000Z",
-    "updated_at": "2026-12-01T09:00:00.000Z"
+    "updated_at": "2026-12-01T12:55:00.000Z"
   },
   {
     "id": "rpi-dec-08",
     "title": "Motion Donasi · Hari Terakhir Sedekah Alat Tulis",
     "campaign_tag": "sedekah-alat-tulis",
     "pipeline": "TYPE_B_MOTION_DONASI",
+    "skit_format": "",
     "status": "IDEA",
     "publish_date": "2026-12-08",
     "locked": false,
     "hook_3sec": "HARI INI TERAKHIR SEDEKAH ALAT TULIS",
+    "description": "Konten penutup fase penggalangan (8 Desember). Menyampaikan tenggat dengan jujur dan tenang agar donatur yang masih berniat berbagi tidak terlewat sebelum fase penyaluran dimulai pada 14–18 Desember.",
+    "full_script": "[0-4 dtk | Hook]\nVisual: Foto anak-anak bersama paket alat tulis.\nTeks: \"HARI INI TERAKHIR SEDEKAH ALAT TULIS (8 DESEMBER).\"\n\n[4-14 dtk | Ajakan Terakhir]\n\"Malam ini penggalangan resmi kami tutup untuk persiapan penyaluran tanggal 14–18 Desember.\"\n\n[14-24 dtk | Paket & Rekening BSI ≥ 5 dtk]\nPaket mulai Rp 50.000 · BSI 2025-2045-09 a.n. Rumah Pelopor Indonesia.\n@kamipelopor · www.rumahpelopor.org",
     "script_points": [
       "Kesempatan terakhir titip paket alat tulis sebelum ditutup malam ini.",
       "Paket Peduli Belajar mulai Rp 50.000.",
       "BSI 2025-2045-09 a.n. Rumah Pelopor Indonesia."
     ],
-    "caption": "Hari ini batas akhir penggalangan Sedekah Alat Tulis (8 Desember). Titipkan kebaikanmu via BSI 2025-2045-09 a.n. Rumah Pelopor Indonesia. @kamipelopor",
+    "caption": "Hari ini batas akhir penggalangan Sedekah Alat Tulis (8 Desember) sebelum masuk tahap penyaluran 14–18 Desember. Titipkan kebaikanmu via BSI 2025-2045-09 a.n. Rumah Pelopor Indonesia. @kamipelopor",
     "reference_video_id": null,
     "asset_paths": [
       "media/alat-tulis-01.jpg",
@@ -252,6 +276,6 @@
     "dignified_checked": false,
     "source": "manual",
     "created_at": "2026-12-01T09:00:00.000Z",
-    "updated_at": "2026-12-01T09:00:00.000Z"
+    "updated_at": "2026-12-01T12:55:00.000Z"
   }
 ]
