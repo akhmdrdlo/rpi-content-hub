@@ -2,6 +2,7 @@ import "server-only";
 import { readFile, writeFile, rename } from "node:fs/promises";
 import path from "node:path";
 import { z } from "zod";
+import defaultCampaigns from "../../../../shared/data/campaigns.json";
 import type { Campaign } from "./campaigns";
 import { pipelineTypes } from "./job-spec";
 import { getSupabaseAdmin } from "./supabase";
@@ -43,23 +44,29 @@ export async function listCampaigns(): Promise<Campaign[]> {
   const sb = getSupabaseAdmin();
   if (sb) {
     const { data, error } = await sb.from("campaigns").select("*").order("created_at", { ascending: true });
-    if (error) throw new Error(`Supabase campaigns: ${error.message}`);
-    return (data ?? []).map((r) => {
-      const rules = (r.rules ?? {}) as Record<string, unknown>;
-      return {
-        tag: String(r.tag),
-        name: String(r.name),
-        pillar: r.pillar as Campaign["pillar"],
-        tone: String(r.tone ?? ""),
-        ...(Array.isArray(rules.phases) && { phases: rules.phases as Campaign["phases"] }),
-        ...(Array.isArray(rules.tiers) && { tiers: rules.tiers as Campaign["tiers"] }),
-        ...(rules.cadence && typeof rules.cadence === "object" ? { cadence: rules.cadence as Campaign["cadence"] } : {}),
-        ...(Array.isArray(rules.preferred_pipelines) && { preferred_pipelines: rules.preferred_pipelines }),
-      } as Campaign;
-    });
+    if (!error && data && data.length > 0) {
+      return data.map((r) => {
+        const rules = (r.rules ?? {}) as Record<string, unknown>;
+        return {
+          tag: String(r.tag),
+          name: String(r.name),
+          pillar: r.pillar as Campaign["pillar"],
+          tone: String(r.tone ?? ""),
+          ...(Array.isArray(rules.phases) && { phases: rules.phases as Campaign["phases"] }),
+          ...(Array.isArray(rules.tiers) && { tiers: rules.tiers as Campaign["tiers"] }),
+          ...(rules.cadence && typeof rules.cadence === "object" ? { cadence: rules.cadence as Campaign["cadence"] } : {}),
+          ...(Array.isArray(rules.preferred_pipelines) && { preferred_pipelines: rules.preferred_pipelines }),
+        } as Campaign;
+      });
+    }
+    if (error) console.warn("[campaigns] Supabase fallback:", error.message);
   }
-  const raw = JSON.parse(await readFile(FILE, "utf8"));
-  return raw as Campaign[];
+  try {
+    const raw = JSON.parse(await readFile(FILE, "utf8"));
+    return raw as Campaign[];
+  } catch {
+    return defaultCampaigns as Campaign[];
+  }
 }
 
 export function mutateCampaigns<T>(fn: (rows: Campaign[]) => T): Promise<T> {

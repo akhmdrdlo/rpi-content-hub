@@ -2,6 +2,8 @@ import "server-only";
 import { readFile, writeFile, rename } from "node:fs/promises";
 import path from "node:path";
 import { z } from "zod";
+import defaultContentItems from "../../../../shared/data/content-items.json";
+import defaultViralVideos from "../../../../shared/data/viral-videos.json";
 import { pipelineTypes } from "./job-spec";
 import { getSupabaseAdmin } from "./supabase";
 
@@ -158,14 +160,21 @@ export async function list<N extends Name>(name: N): Promise<Row<N>[]> {
   if (sb) {
     const table = name === "content-items" ? "content_items" : "viral_videos";
     const { data, error } = await sb.from(table).select("*");
-    if (error) throw new Error(`Supabase ${table}: ${error.message}`);
-    const rows = (data ?? []).map((r) =>
-      name === "content-items" ? rowFromContentSql(r) : rowFromViralSql(r),
-    );
-    return rows as Row<N>[];
+    if (!error) {
+      const rows = (data ?? []).map((r) =>
+        name === "content-items" ? rowFromContentSql(r) : rowFromViralSql(r),
+      );
+      return rows as Row<N>[];
+    }
+    console.warn(`[store] Supabase ${table} fallback:`, error.message);
   }
-  const raw = JSON.parse(await readFile(path.join(DATA_DIR, `${name}.json`), "utf8"));
-  return z.array(collections[name]).parse(raw) as Row<N>[];
+  try {
+    const raw = JSON.parse(await readFile(path.join(DATA_DIR, `${name}.json`), "utf8"));
+    return z.array(collections[name]).parse(raw) as Row<N>[];
+  } catch {
+    const bundled = name === "content-items" ? defaultContentItems : defaultViralVideos;
+    return z.array(collections[name]).parse(bundled) as Row<N>[];
+  }
 }
 
 export function mutate<N extends Name, T>(name: N, fn: (rows: Row<N>[]) => T): Promise<T> {

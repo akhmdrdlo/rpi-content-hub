@@ -2,6 +2,7 @@ import "server-only";
 import { readdir, readFile, rename, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { z } from "zod";
+import defaultAssets from "../../../../../../../shared/data/asset-index.json";
 import { ASSET_FOLDERS, kindOf, PUBLIC_DIR } from "./asset-path";
 
 const INDEX_FILE = path.resolve(process.cwd(), "..", "..", "shared", "data", "asset-index.json");
@@ -18,7 +19,11 @@ export const assetSchema = z.looseObject({
 export type Asset = z.infer<typeof assetSchema>;
 
 export async function readIndex(): Promise<Asset[]> {
-  return z.array(assetSchema).parse(JSON.parse(await readFile(INDEX_FILE, "utf8")));
+  try {
+    return z.array(assetSchema).parse(JSON.parse(await readFile(INDEX_FILE, "utf8")));
+  } catch {
+    return z.array(assetSchema).parse(defaultAssets);
+  }
 }
 
 let queue: Promise<unknown> = Promise.resolve();

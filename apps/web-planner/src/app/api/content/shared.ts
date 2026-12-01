@@ -2,7 +2,8 @@ import "server-only";
 import { readdir } from "node:fs/promises";
 import path from "node:path";
 import { z } from "zod";
-import { campaigns, phaseStatus } from "@/lib/campaigns";
+import { phaseStatus } from "@/lib/campaigns";
+import { listCampaigns } from "@/lib/campaigns-store";
 import { listDalil } from "@/lib/dalil-store";
 import { formatDate, hijriParts } from "@/lib/dates";
 import { jobSpecSchema, type JobSpec } from "@/lib/job-spec";
@@ -69,7 +70,8 @@ export async function buildJob(item: ContentItem) {
   const next = Math.max(0, ...used) + 1;
   if (next > 999) return { error: `Nomor job untuk ${item.publish_date} sudah habis (999).` };
 
-  const campaign = campaigns.find((c) => c.tag === item.campaign_tag);
+  const allCampaigns = await listCampaigns();
+  const campaign = allCampaigns.find((c) => c.tag === item.campaign_tag);
   const isB = item.pipeline === "TYPE_B_MOTION_DONASI";
   const count = Math.max(item.script_points.length, item.asset_paths.length);
   const scenes: NonNullable<JobSpec["content"]["script_scenes"]> = Array.from({ length: count }, (_, i) => ({

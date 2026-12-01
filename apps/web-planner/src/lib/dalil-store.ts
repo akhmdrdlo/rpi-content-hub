@@ -2,6 +2,7 @@ import "server-only";
 import { readFile, writeFile, rename } from "node:fs/promises";
 import path from "node:path";
 import { z } from "zod";
+import defaultDalil from "../../../../shared/data/dalil-bank.json";
 import { getSupabaseAdmin } from "./supabase";
 
 const FILE = path.resolve(process.cwd(), "../../shared/data/dalil-bank.json");
@@ -25,17 +26,23 @@ export async function listDalil(): Promise<DalilEntry[]> {
   const sb = getSupabaseAdmin();
   if (sb) {
     const { data, error } = await sb.from("dalil_bank").select("*").order("id", { ascending: true });
-    if (error) throw new Error(`Supabase dalil_bank: ${error.message}`);
-    return z.array(dalilEntrySchema).parse(
-      (data ?? []).map((r) => ({
-        ...r,
-        arabic: r.arabic ?? undefined,
-        note: r.note ?? undefined,
-      })),
-    );
+    if (!error && data && data.length > 0) {
+      return z.array(dalilEntrySchema).parse(
+        data.map((r) => ({
+          ...r,
+          arabic: r.arabic ?? undefined,
+          note: r.note ?? undefined,
+        })),
+      );
+    }
+    if (error) console.warn("[dalil] Supabase fallback:", error.message);
   }
-  const raw = JSON.parse(await readFile(FILE, "utf8"));
-  return z.array(dalilEntrySchema).parse(raw);
+  try {
+    const raw = JSON.parse(await readFile(FILE, "utf8"));
+    return z.array(dalilEntrySchema).parse(raw);
+  } catch {
+    return z.array(dalilEntrySchema).parse(defaultDalil);
+  }
 }
 
 export function mutateDalil<T>(fn: (rows: DalilEntry[]) => T): Promise<T> {
