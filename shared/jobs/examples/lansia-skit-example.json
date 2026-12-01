@@ -1,0 +1,56 @@
+{
+  "job_id": "RPI-20261206-001",
+  "status": "READY_TO_RENDER",
+  "publish_date": "2026-12-06",
+  "campaign_tag": "lansia-produktif",
+  "pipeline_type": "TYPE_D_SKITS_DOC",
+  "format": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "target_duration_sec": 21
+  },
+  "source": {
+    "speaker": "Program Lansia Produktif · Rumah Pelopor"
+  },
+  "content": {
+    "hook_3sec": "USIA SENJA BUKAN ALASAN BERHENTI BERKARYA",
+    "headline": "Lansia Produktif",
+    "script_scenes": [
+      {
+        "scene": 1,
+        "duration_sec": 6,
+        "visual_asset": "media/aksi-sosial-cek-kesehatan-01.jpg",
+        "motion": "ken-burns-in",
+        "overlay_text": "Tetap sehat, mandiri, dan berdaya di usia senja."
+      },
+      {
+        "scene": 2,
+        "duration_sec": 6,
+        "visual_asset": "media/aksi-sosial-cek-kesehatan-02.jpg",
+        "motion": "ken-burns-out",
+        "overlay_text": "Pemeriksaan kesehatan rutin menjaga semangat berkarya."
+      },
+      {
+        "scene": 3,
+        "duration_sec": 6,
+        "visual_asset": "media/aksi-sosial-cek-kesehatan-03.jpg",
+        "motion": "ken-burns-in",
+        "overlay_text": "Bersama Rumah Pelopor, lansia terus menebar manfaat."
+      }
+    ],
+    "cta_outro": {
+      "show_bank_info": false
+    }
+  },
+  "audio": {
+    "bgm_volume": 0.15
+  },
+  "syariah_verification": {
+    "dalil_id": null,
+    "verified_by_human": true,
+    "dignified_storytelling_passed": true
+  },
+  "caption_final": "Usia senja bukan alasan berhenti berkarya. Mari dukung kemandirian program Lansia Produktif bersama @kamipelopor."
+}

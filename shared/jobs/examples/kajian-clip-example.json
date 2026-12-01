@@ -1,0 +1,52 @@
+{
+  "job_id": "RPI-20261204-001",
+  "status": "READY_TO_RENDER",
+  "publish_date": "2026-12-04",
+  "campaign_tag": "sedekah-dhuafa",
+  "pipeline_type": "TYPE_A_CLIPPER",
+  "format": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "target_duration_sec": 24
+  },
+  "source": {
+    "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "local_file": "media/kajian-rezeki-01.mp4",
+    "start": "00:12:10",
+    "end": "00:12:31",
+    "speaker": "Ustadz Adi Hidayat",
+    "source_title": "Kajian Subuh · Keberkahan Harta yang Dibagikan"
+  },
+  "content": {
+    "hook_3sec": "REZEKI TIDAK PERNAH SALAH ALAMAT",
+    "headline": "Keberkahan Berbagi",
+    "script_scenes": [
+      {
+        "scene": 1,
+        "duration_sec": 6,
+        "visual_asset": "media/kajian-rezeki-01.mp4",
+        "overlay_text": "Harta yang kita tahan akan habis, yang kita bagikan akan kekal."
+      },
+      {
+        "scene": 2,
+        "duration_sec": 6,
+        "visual_asset": "media/kajian-rezeki-01.mp4",
+        "overlay_text": "Mulai hari Jumat dengan sedekah terbaik untuk sesama."
+      }
+    ],
+    "cta_outro": {
+      "show_bank_info": false
+    }
+  },
+  "audio": {
+    "bgm_volume": 0.12
+  },
+  "syariah_verification": {
+    "dalil_id": null,
+    "verified_by_human": true,
+    "dignified_storytelling_passed": true
+  },
+  "caption_final": "Rezeki tidak pernah salah alamat. Yuk mulai pagi ini dengan berbagi kebaikan. @kamipelopor"
+}

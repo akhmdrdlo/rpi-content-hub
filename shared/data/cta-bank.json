@@ -1,0 +1,49 @@
+{
+  "fixed": [
+    { "label": "Rekening BSI", "text": "BSI 2025-2045-09 a.n. Rumah Pelopor Indonesia" },
+    { "label": "Media sosial", "text": "@kamipelopor" },
+    { "label": "Website", "text": "www.rumahpelopor.org" }
+  ],
+  "cta": [
+    {
+      "label": "Sedekah Alat Tulis",
+      "campaign_tag": "sedekah-alat-tulis",
+      "text": "Mari lengkapi tas sekolah mereka sebelum 8 Desember. Salurkan sedekah alat tulis melalui BSI 2025-2045-09 a.n. Rumah Pelopor Indonesia."
+    },
+    {
+      "label": "Paket donasi",
+      "campaign_tag": "sedekah-alat-tulis",
+      "text": "Pilih paketmu: Peduli Belajar Rp 50.000 · Sahabat Literasi Rp 100.000 · Semangat Cita-Cita Rp 150.000 · Generasi Cerdas Rp 200.000."
+    },
+    {
+      "label": "Sedekah Jumat",
+      "campaign_tag": "sedekah-dhuafa",
+      "text": "Jumat ini, sisihkan sedikit rezeki untuk saudara dhuafa. Transfer ke BSI 2025-2045-09 a.n. Rumah Pelopor Indonesia."
+    },
+    {
+      "label": "Lansia Produktif",
+      "campaign_tag": "lansia-produktif",
+      "text": "Dukung para lansia tetap berkarya dan mandiri. Info program lengkap di www.rumahpelopor.org."
+    },
+    {
+      "label": "Ajak berbagi",
+      "campaign_tag": "dakwah-retensi",
+      "text": "Kalau tulisan ini bermanfaat, bagikan ke satu orang yang kamu sayangi. Ikuti @kamipelopor untuk pengingat kebaikan setiap hari."
+    },
+    {
+      "label": "Konfirmasi donasi",
+      "campaign_tag": null,
+      "text": "Konfirmasi donasi dan info program lengkap di www.rumahpelopor.org atau DM @kamipelopor."
+    }
+  ],
+  "hashtags": [
+    "#KamiPelopor",
+    "#RumahPeloporIndonesia",
+    "#SedekahJumat",
+    "#SedekahAlatTulis",
+    "#SedekahDhuafa",
+    "#LansiaProduktif",
+    "#BerbagiKebaikan",
+    "#SedekahPendidikan"
+  ]
+}

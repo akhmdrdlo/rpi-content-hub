@@ -1,0 +1,126 @@
+[
+  {
+    "path": "logo/rpi-logo.png",
+    "kind": "image",
+    "tags": [
+      "logo",
+      "rpi"
+    ]
+  },
+  {
+    "path": "logo/bsi-logo.png",
+    "kind": "image",
+    "tags": [
+      "logo",
+      "bsi",
+      "rekening"
+    ]
+  },
+  {
+    "path": "media/alat-tulis-01.jpg",
+    "kind": "image",
+    "tags": [
+      "alat-tulis",
+      "anak",
+      "dokumentasi-penyaluran"
+    ],
+    "source": "Foto asli poster resmi Gerakan Sedekah Akhir Tahun (dicrop, blur fill 9:16)"
+  },
+  {
+    "path": "media/alat-tulis-02.jpg",
+    "kind": "image",
+    "tags": [
+      "alat-tulis",
+      "anak",
+      "dokumentasi-penyaluran"
+    ],
+    "source": "Foto asli poster resmi Gerakan Sedekah Akhir Tahun (dicrop, blur fill 9:16)"
+  },
+  {
+    "path": "media/alat-tulis-03.jpg",
+    "kind": "image",
+    "tags": [
+      "alat-tulis",
+      "anak",
+      "dokumentasi-penyaluran"
+    ],
+    "source": "Foto asli poster resmi Gerakan Sedekah Akhir Tahun (dicrop, blur fill 9:16)"
+  },
+  {
+    "path": "media/aksi-sosial-cek-kesehatan-01.jpg",
+    "kind": "image",
+    "tags": [
+      "lansia",
+      "dhuafa",
+      "aksi-sosial",
+      "relawan"
+    ],
+    "source": "Dokumentasi lapangan RPI 2025-02-05"
+  },
+  {
+    "path": "media/aksi-sosial-cek-kesehatan-02.jpg",
+    "kind": "image",
+    "tags": [
+      "lansia",
+      "dhuafa",
+      "aksi-sosial",
+      "relawan"
+    ],
+    "source": "Dokumentasi lapangan RPI 2025-02-05"
+  },
+  {
+    "path": "media/aksi-sosial-cek-kesehatan-03.jpg",
+    "kind": "image",
+    "tags": [
+      "lansia",
+      "dhuafa",
+      "aksi-sosial",
+      "relawan"
+    ],
+    "source": "Dokumentasi lapangan RPI 2025-02-05"
+  },
+  {
+    "path": "media/aksi-sosial-cek-kesehatan-04.jpg",
+    "kind": "image",
+    "tags": [
+      "lansia",
+      "dhuafa",
+      "aksi-sosial",
+      "relawan"
+    ],
+    "source": "Dokumentasi lapangan RPI 2025-02-05"
+  },
+  {
+    "path": "media/aksi-sosial-cek-kesehatan-05.jpg",
+    "kind": "image",
+    "tags": [
+      "lansia",
+      "dhuafa",
+      "aksi-sosial",
+      "relawan"
+    ],
+    "source": "Dokumentasi lapangan RPI 2025-02-05"
+  },
+  {
+    "path": "media/aksi-sosial-cek-kesehatan-06.jpg",
+    "kind": "image",
+    "tags": [
+      "lansia",
+      "dhuafa",
+      "aksi-sosial",
+      "relawan"
+    ],
+    "source": "Dokumentasi lapangan RPI 2025-02-05"
+  },
+  {
+    "path": "media/aksi-sosial-cek-kesehatan-07.jpg",
+    "kind": "image",
+    "tags": [
+      "lansia",
+      "dhuafa",
+      "aksi-sosial",
+      "relawan"
+    ],
+    "source": "Dokumentasi lapangan RPI 2025-02-05"
+  }
+]

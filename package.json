@@ -1,0 +1,9 @@
+{
+  "name": "rpi-content-engine",
+  "private": true,
+  "workspaces": ["apps/web-planner"],
+  "scripts": {
+    "dev": "npm run dev -w web-planner",
+    "studio": "npm --prefix apps/video-studio run dev"
+  }
+}

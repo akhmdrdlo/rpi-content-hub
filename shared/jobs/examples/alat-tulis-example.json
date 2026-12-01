@@ -1,0 +1,67 @@
+{
+  "job_id": "RPI-20261203-001",
+  "status": "READY_TO_RENDER",
+  "publish_date": "2026-12-03",
+  "campaign_tag": "sedekah-alat-tulis",
+  "pipeline_type": "TYPE_B_MOTION_DONASI",
+  "format": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "target_duration_sec": 30
+  },
+  "content": {
+    "hook_3sec": "SETIAP ANAK BERHAK BELAJAR",
+    "headline": "Sedekah Alat Tulis",
+    "subheadline": "Bantu adik-adik kita siap sekolah",
+    "script_scenes": [
+      {
+        "scene": 1,
+        "duration_sec": 5,
+        "visual_asset": "media/alat-tulis-01.jpg",
+        "motion": "ken-burns-in",
+        "overlay_text": "SETIAP ANAK BERHAK BELAJAR"
+      },
+      {
+        "scene": 2,
+        "duration_sec": 6,
+        "visual_asset": "media/alat-tulis-02.jpg",
+        "motion": "pan-left",
+        "overlay_text": "Semangat mereka besar, alat tulisnya terbatas"
+      },
+      {
+        "scene": 3,
+        "duration_sec": 6,
+        "visual_asset": "media/alat-tulis-03.jpg",
+        "motion": "ken-burns-out",
+        "overlay_text": "Satu paket alat tulis, satu langkah menuju cita-cita"
+      },
+      {
+        "scene": 4,
+        "duration_sec": 7,
+        "visual_asset": "COMPONENT:DonationTiers",
+        "overlay_text": "Pilih paket sedekahmu",
+        "tiers": [
+          { "label": "Peduli Belajar", "amount": "Rp 50.000" },
+          { "label": "Sahabat Literasi", "amount": "Rp 100.000" },
+          { "label": "Semangat Cita-Cita", "amount": "Rp 150.000" },
+          { "label": "Generasi Cerdas", "amount": "Rp 200.000" }
+        ]
+      }
+    ],
+    "cta_outro": {
+      "show_bank_info": true,
+      "urgency_badge": "Terakhir 8 Desember!"
+    }
+  },
+  "audio": {
+    "bgm_volume": 0.15
+  },
+  "syariah_verification": {
+    "dalil_id": null,
+    "verified_by_human": true,
+    "dignified_storytelling_passed": true
+  },
+  "caption_final": "Setiap anak berhak belajar. Yuk sedekah alat tulis sebelum 8 Desember. BSI 2025-2045-09 a.n. Rumah Pelopor Indonesia. @kamipelopor"
+}

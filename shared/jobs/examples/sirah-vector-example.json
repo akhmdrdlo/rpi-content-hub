@@ -1,0 +1,57 @@
+{
+  "job_id": "RPI-20261205-001",
+  "status": "READY_TO_RENDER",
+  "publish_date": "2026-12-05",
+  "campaign_tag": "dakwah-retensi",
+  "pipeline_type": "TYPE_C_VECTOR_ANIM",
+  "format": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "target_duration_sec": 24
+  },
+  "content": {
+    "hook_3sec": "CAHAYA ILMU YANG TAK PERNAH PADAM",
+    "headline": "Menuntut Ilmu Sepanjang Hayat",
+    "subheadline": "Kisah keteladanan generasi pelopor",
+    "script_scenes": [
+      {
+        "scene": 1,
+        "duration_sec": 5,
+        "visual_asset": "COMPONENT:RosetteBloom",
+        "overlay_text": "CAHAYA ILMU YANG TAK PERNAH PADAM"
+      },
+      {
+        "scene": 2,
+        "duration_sec": 5,
+        "visual_asset": "COMPONENT:DesertNight",
+        "overlay_text": "Di tengah gelapnya malam, satu pelita ilmu menuntun langkah."
+      },
+      {
+        "scene": 3,
+        "duration_sec": 5,
+        "visual_asset": "COMPONENT:ScrollBook",
+        "overlay_text": "Para ulama menjaga amanah ilmu dengan ketekunan dan adab."
+      },
+      {
+        "scene": 4,
+        "duration_sec": 6,
+        "visual_asset": "COMPONENT:MosqueArch",
+        "overlay_text": "Mari wariskan semangat belajar untuk generasi pelopor."
+      }
+    ],
+    "cta_outro": {
+      "show_bank_info": false
+    }
+  },
+  "audio": {
+    "bgm_volume": 0.15
+  },
+  "syariah_verification": {
+    "dalil_id": null,
+    "verified_by_human": true,
+    "dignified_storytelling_passed": true
+  },
+  "caption_final": "Cahaya ilmu menuntun langkah kita menuju kebaikan. Simpan & bagikan pengingat ini. @kamipelopor"
+}

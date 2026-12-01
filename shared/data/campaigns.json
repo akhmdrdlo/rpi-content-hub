@@ -1,0 +1,43 @@
+[
+  {
+    "tag": "sedekah-alat-tulis",
+    "name": "Sedekah Alat Tulis",
+    "pillar": "fundraising",
+    "preferred_pipelines": ["TYPE_B_MOTION_DONASI", "TYPE_D_SKITS_DOC", "TYPE_C_VECTOR_ANIM"],
+    "tone": "Urgency tapi hangat; semangat belajar anak yatim/dhuafa",
+    "phases": [
+      { "name": "Penggalangan", "end": "2026-12-08", "hard_deadline": true },
+      { "name": "Update & Penyaluran", "start": "2026-12-14", "end": "2026-12-18" }
+    ],
+    "tiers": [
+      { "label": "Peduli Belajar", "amount": "Rp 50.000" },
+      { "label": "Sahabat Literasi", "amount": "Rp 100.000" },
+      { "label": "Semangat Cita-Cita", "amount": "Rp 150.000" },
+      { "label": "Generasi Cerdas", "amount": "Rp 200.000" }
+    ]
+  },
+  {
+    "tag": "sedekah-dhuafa",
+    "name": "Sedekah Dhuafa",
+    "pillar": "fundraising",
+    "preferred_pipelines": ["TYPE_A_CLIPPER", "TYPE_B_MOTION_DONASI"],
+    "tone": "Menyentuh hati, dignified storytelling",
+    "cadence": { "per_week": [1, 2], "preferred_slots": ["thu-evening", "fri-morning"] }
+  },
+  {
+    "tag": "lansia-produktif",
+    "name": "Lansia Produktif",
+    "pillar": "fundraising",
+    "preferred_pipelines": ["TYPE_D_SKITS_DOC"],
+    "tone": "Inspiratif, memuliakan kemandirian",
+    "cadence": { "per_week": [1, 1], "duration_sec": [45, 60] }
+  },
+  {
+    "tag": "dakwah-retensi",
+    "name": "Dakwah & Retensi",
+    "pillar": "dakwah",
+    "preferred_pipelines": ["TYPE_A_CLIPPER", "TYPE_C_VECTOR_ANIM", "TYPE_D_SKITS_DOC"],
+    "tone": "Relatable, ringan, shareable, tanpa hard-selling",
+    "cadence": { "per_week": [3, 4] }
+  }
+]

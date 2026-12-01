@@ -1,0 +1,21 @@
+[
+  {
+    "id": "QS-AL-BAQARAH-261",
+    "category": ["sedekah", "dhuafa", "alat-tulis"],
+    "source": "QS. Al-Baqarah: 261",
+    "arabic": "مَثَلُ الَّذِينَ يُنْفِقُونَ أَمْوَالَهُمْ فِي سَبِيلِ اللَّهِ كَمَثَلِ حَبَّةٍ أَنْبَتَتْ سَبْعَ سَنَابِلَ فِي كُلِّ سُنْبُلَةٍ مِائَةُ حَبَّةٍ ۗ وَاللَّهُ يُضَاعِفُ لِمَنْ يَشَاءُ ۗ وَاللَّهُ وَاسِعٌ عَلِيمٌ",
+    "translation_id": "Perumpamaan orang yang menginfakkan hartanya di jalan Allah seperti sebutir biji yang menumbuhkan tujuh tangkai, pada setiap tangkai ada seratus biji. Allah melipatgandakan bagi siapa yang Dia kehendaki, dan Allah Mahaluas, Maha Mengetahui.",
+    "verified": false,
+    "verified_by": null,
+    "note": "Cocokkan teks Arab & terjemahan dengan Qur'an Kemenag sebelum set verified=true."
+  },
+  {
+    "id": "HR-MUSLIM-2699",
+    "category": ["ilmu", "alat-tulis", "edukasi"],
+    "source": "HR. Muslim No. 2699",
+    "translation_id": "Barangsiapa menempuh suatu jalan untuk mencari ilmu, maka Allah akan mudahkan baginya jalan menuju surga.",
+    "verified": false,
+    "verified_by": null,
+    "note": "Cek nomor & lafaz di kitab/aplikasi hadits terpercaya sebelum set verified=true."
+  }
+]

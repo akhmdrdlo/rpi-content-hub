@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "web-planner",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "-w", "web-planner"],
+      "port": 3000
+    },
+    {
+      "name": "video-studio",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "apps/video-studio", "run", "dev", "--", "--port", "3001"],
+      "port": 3001
+    }
+  ]
+}
