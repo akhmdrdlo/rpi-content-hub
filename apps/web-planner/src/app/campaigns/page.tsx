@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { connection } from "next/server";
 import { CampaignsManager } from "@/components/campaigns/campaigns-manager";
+import { EditorialLoading } from "@/components/editorial-loading";
 import { PageHeader } from "@/components/page-header";
 import { listCampaigns } from "@/lib/campaigns-store";
 
@@ -17,7 +18,7 @@ export default function CampaignsPage() {
         tags={["Dashboard", "Kalender", "Ritme"]}
         description="Buat kampanye penggalangan atau ritme dakwah baru, lalu hubungkan otomatis ke Dashboard dan penanda tanggal di Kalender Planner."
       />
-      <Suspense fallback={<div className="h-96 rounded-2xl bg-card ring-1 ring-border" aria-hidden />}>
+      <Suspense fallback={<EditorialLoading label="Memuat daftar kampanye…" variant="grid" />}>
         <CampaignsData />
       </Suspense>
     </>

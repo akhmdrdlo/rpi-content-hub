@@ -9,6 +9,7 @@ import { MosqueSkyline } from "@/components/brand/mosque-skyline";
 import { Rosette } from "@/components/brand/rosette";
 import { ScallopEdge } from "@/components/brand/scallop-edge";
 import { StarMedallion } from "@/components/brand/star-medallion";
+import { EditorialLoading } from "@/components/editorial-loading";
 import { Ornament } from "@/components/ornament";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
@@ -22,7 +23,7 @@ const section = "border-t border-dotted border-gold pt-4";
 
 export default function DashboardPage() {
   return (
-    <Suspense fallback={<div className="h-96 rounded-2xl bg-card ring-1 ring-border" aria-hidden />}>
+    <Suspense fallback={<EditorialLoading label="Memuat ringkasan kampanye…" variant="hero" />}>
       <DashboardContent />
     </Suspense>
   );

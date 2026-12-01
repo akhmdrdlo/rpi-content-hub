@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Inter, Plus_Jakarta_Sans } from "next/font/google";
 import { Sidebar } from "@/components/sidebar";
+import { StartupSplash } from "@/components/startup-splash";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import "./globals.css";
 
@@ -28,6 +29,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="id" className={`${inter.variable} ${jakarta.variable} ${cormorant.variable} antialiased`}>
       <body className="min-h-dvh">
         <TooltipProvider>
+          <StartupSplash />
           <Sidebar />
           <main className="md:pl-64">
             <div className="mx-auto w-full max-w-6xl px-4 py-10 sm:px-8 md:py-14 md:pl-12">{children}</div>

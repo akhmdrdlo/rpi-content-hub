@@ -2,7 +2,8 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { CalendarDays, CheckCircle2, Flag, Lock, Pencil, Plus, Trash2, X } from "lucide-react";
+import { CalendarDays, CheckCircle2, Flag, Loader2, Lock, Pencil, Plus, Trash2, X } from "lucide-react";
+import { Rosette } from "@/components/brand/rosette";
 import { Ornament } from "@/components/ornament";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -155,7 +156,12 @@ export function CampaignsManager({ initial }: { initial: Campaign[] }) {
 
   return (
     <div className="grid gap-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)]">
-      <form onSubmit={submit} className="grid gap-5 self-start rounded-2xl bg-card p-6 ring-1 ring-gold/35">
+      <form onSubmit={submit} className="relative grid gap-5 self-start overflow-hidden rounded-2xl bg-card p-6 ring-1 ring-gold/35">
+        {busy && (
+          <div className="absolute inset-x-0 top-0 h-1 overflow-hidden bg-gold/15" aria-hidden>
+            <div className="animate-shimmer-bar h-full w-2/5 rounded-full bg-gradient-to-r from-gold/40 via-amber to-primary" />
+          </div>
+        )}
         <div className="border-t border-dotted border-gold pt-3">
           <h2 className="text-lg font-bold text-navy">{editingTag ? "Edit kampanye" : "Buat kampanye baru"}</h2>
           <p className="mt-1 text-sm text-muted-foreground">
@@ -303,13 +309,19 @@ export function CampaignsManager({ initial }: { initial: Campaign[] }) {
           </p>
         )}
 
-        <div className="flex flex-wrap gap-2">
+        <div className="flex flex-wrap items-center gap-3">
           <Button type="submit" className="h-11 gap-2 px-5" disabled={busy}>
-            <Plus aria-hidden />
+            {busy ? <Loader2 className="size-4 animate-spin" aria-hidden /> : <Plus aria-hidden />}
             {busy ? "Menyimpan…" : editingTag ? "Simpan perubahan" : "Simpan & hubungkan kampanye"}
           </Button>
+          {busy && (
+            <span role="status" className="inline-flex items-center gap-2 text-xs font-medium text-navy">
+              <Rosette className="animate-rosette-draw size-5 text-gold" strokeWidth={1.3} />
+              Menghubungkan ke Dashboard &amp; Kalender…
+            </span>
+          )}
           {editingTag && (
-            <Button type="button" variant="outline" className="h-11 gap-2 px-4" onClick={cancelEdit}>
+            <Button type="button" variant="outline" className="h-11 gap-2 px-4" disabled={busy} onClick={cancelEdit}>
               <X aria-hidden />
               Batal edit
             </Button>

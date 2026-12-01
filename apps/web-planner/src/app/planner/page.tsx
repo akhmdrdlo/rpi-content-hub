@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { connection } from "next/server";
+import { EditorialLoading } from "@/components/editorial-loading";
 import { PageHeader } from "@/components/page-header";
 import { Planner } from "@/components/planner/planner";
 import { todayISO } from "@/lib/dates";
@@ -20,7 +21,7 @@ export default function PlannerPage() {
         tags={["Masehi & Hijriah", "Syariah Gate"]}
         description="Lihat bulan ini dalam penanggalan Masehi dan Hijriah, lalu gerakkan konten dari ide sampai terjadwal."
       />
-      <Suspense fallback={<div className="h-[32rem] rounded-2xl bg-card ring-1 ring-border" aria-hidden />}>
+      <Suspense fallback={<EditorialLoading label="Menyiapkan Planner & Kalender Hijriah…" variant="board" />}>
         <PlannerData />
       </Suspense>
     </>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { io } from "next/cache";
+import { EditorialLoading } from "@/components/editorial-loading";
 import { PageHeader } from "@/components/page-header";
 import { ViralRadar } from "@/components/viral/viral-radar";
 import { listCampaigns } from "@/lib/campaigns-store";
@@ -20,7 +21,7 @@ export default function Page() {
         tags={["Hook 3 Detik", "Remix Adab"]}
         description="Simpan video yang sedang ramai, bedah hook 3 detik pertamanya, lalu remix jadi ide yang tetap jujur dan sesuai adab."
       />
-      <Suspense fallback={<div className="h-96 rounded-2xl bg-card ring-1 ring-border" aria-hidden />}>
+      <Suspense fallback={<EditorialLoading label="Memuat referensi Viral Radar…" variant="grid" />}>
         <RadarData />
       </Suspense>
     </>

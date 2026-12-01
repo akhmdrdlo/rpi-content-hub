@@ -194,9 +194,58 @@
 }
 
 .card-lift {
-  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1);
+  transition: border-color 200ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1), background-color 200ms ease;
 }
 .card-lift:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 10px 26px -12px rgb(20 36 31 / 0.16);
+  box-shadow: 0 12px 28px -14px rgb(14 90 64 / 0.22);
+}
+
+@keyframes rosette-draw {
+  0% {
+    stroke-dashoffset: 640;
+    opacity: 0.45;
+  }
+  50% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: -640;
+    opacity: 0.45;
+  }
+}
+
+@keyframes shimmer-sweep {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(220%);
+  }
+}
+
+@keyframes splash-seal {
+  0% {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-rosette-draw path,
+.animate-rosette-draw circle,
+.animate-rosette-draw rect {
+  stroke-dasharray: 640;
+  animation: rosette-draw 2.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.animate-shimmer-bar {
+  animation: shimmer-sweep 1.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.animate-splash-seal {
+  animation: splash-seal 480ms cubic-bezier(0.16, 1, 0.3, 1) both;
 }

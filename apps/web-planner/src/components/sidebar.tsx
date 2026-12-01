@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { BookOpenCheck, Boxes, CalendarDays, Clapperboard, Film, Flag, LayoutDashboard, Menu, Radar, X } from "lucide-react";
 import { ArabesquePattern } from "@/components/brand/arabesque-pattern";
 import { ScallopEdge } from "@/components/brand/scallop-edge";
@@ -35,27 +35,46 @@ function Wordmark({ onNavigate }: { onNavigate?: () => void }) {
   );
 }
 
-function NavLinks({ onNavigate }: { onNavigate?: () => void }) {
+function NavLinks({
+  onNavigate,
+  onStartNav,
+  pendingHref,
+}: {
+  onNavigate?: () => void;
+  onStartNav?: (href: string) => void;
+  pendingHref?: string | null;
+}) {
   const pathname = usePathname();
   return (
     <ul className="flex flex-col gap-1">
       {nav.map(({ href, label, icon: Icon }) => {
         const active = href === "/" ? pathname === "/" : pathname.startsWith(href);
+        const loading = pendingHref === href && !active;
         return (
           <li key={href}>
             <Link
               href={href}
-              onClick={onNavigate}
+              onClick={() => {
+                if (!active) onStartNav?.(href);
+                onNavigate?.();
+              }}
               aria-current={active ? "page" : undefined}
               className={cn(
                 "relative flex min-h-11 items-center gap-3 rounded-lg px-3 text-sm font-medium text-white/90 transition-colors hover:bg-white/10 hover:text-white",
                 active &&
                   "bg-sidebar-accent font-semibold text-ivory after:absolute after:inset-x-3 after:bottom-1.5 after:h-px after:bg-gold",
+                loading && "bg-white/10 text-ivory",
                 focusOnGreen,
               )}
             >
               <Icon className="size-4.5" aria-hidden />
               {label}
+              {loading && (
+                <span
+                  aria-label="Memuat halaman"
+                  className="ml-auto size-2 rounded-full bg-amber animate-ping"
+                />
+              )}
             </Link>
           </li>
         );
@@ -66,10 +85,25 @@ function NavLinks({ onNavigate }: { onNavigate?: () => void }) {
 
 export function Sidebar() {
   const drawer = useRef<HTMLDialogElement>(null);
+  const pathname = usePathname();
+  const [pendingHref, setPendingHref] = useState<string | null>(null);
   const close = () => drawer.current?.close();
+
+  useEffect(() => {
+    setPendingHref(null);
+  }, [pathname]);
 
   return (
     <>
+      {pendingHref && (
+        <div
+          role="progressbar"
+          aria-label="Memuat halaman"
+          className="fixed inset-x-0 top-0 z-50 h-1 overflow-hidden bg-gold/20"
+        >
+          <div className="animate-shimmer-bar h-full w-2/5 rounded-full bg-gradient-to-r from-gold via-amber to-white" />
+        </div>
+      )}
       <aside className="fixed inset-y-0 left-0 z-30 hidden w-64 flex-col gap-10 bg-sidebar px-5 py-7 md:flex">
         <ArabesquePattern />
         <ScallopEdge side="left" className="absolute inset-y-0 left-full text-sidebar" />
@@ -79,7 +113,7 @@ export function Sidebar() {
           <Wordmark />
         </div>
         <nav aria-label="Navigasi utama" className="relative">
-          <NavLinks />
+          <NavLinks onStartNav={setPendingHref} pendingHref={pendingHref} />
         </nav>
         <p className="relative mt-auto border-t border-gold/50 pt-4 font-serif text-base text-white/90 italic">
           Rumah Pelopor Indonesia
@@ -119,7 +153,7 @@ export function Sidebar() {
             </button>
           </div>
           <nav aria-label="Navigasi utama">
-            <NavLinks onNavigate={close} />
+            <NavLinks onNavigate={close} onStartNav={setPendingHref} pendingHref={pendingHref} />
           </nav>
         </div>
       </dialog>

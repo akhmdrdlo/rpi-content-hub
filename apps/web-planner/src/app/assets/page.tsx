@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { io } from "next/cache";
+import { EditorialLoading } from "@/components/editorial-loading";
 import { PageHeader } from "@/components/page-header";
 import { AssetBrowser } from "@/components/assets/asset-browser";
 import { readIndex } from "@/app/api/assets/_lib/asset-index";
@@ -17,7 +18,7 @@ export default function Page() {
         tags={["Foto & Video", "Audio", "Safe Path"]}
         description="Foto, video, dan audio kegiatan Rumah Pelopor. Salin path-nya ke kartu Planner supaya job render memakai file yang memang ada."
       />
-      <Suspense fallback={<div className="h-96 rounded-2xl bg-card ring-1 ring-border" aria-hidden />}>
+      <Suspense fallback={<EditorialLoading label="Memuat indeks aset media…" variant="grid" />}>
         <AssetData />
       </Suspense>
     </>
